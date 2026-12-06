@@ -1,0 +1,20 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+
+release/
+
+desktop/app/
+
+# l'installer si pubblica come asset della release, non nel repo
+site/download/
+
+# schermate di lavoro (le immagini della landing stanno in site/img)
+/screenshot-*.png
+/photo-*.png
+/tier-*.png
+/materiali-*.png
+/ai-boza.png
+/site-preview-*.png

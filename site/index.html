@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Casa 3D — dalla planimetria alla casa arredata</title>
+    <meta
+      name="description"
+      content="Carichi la planimetria, tracci i muri in scala, arredi la casa in 3D e la fotografi con il path tracer. Tutto sul tuo PC: nessun account, nessun cloud."
+    />
+    <meta name="theme-color" content="#0c0d11" />
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="glow glow-a" aria-hidden="true"></div>
+    <div class="glow glow-b" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+            <path d="M3 11 12 4l9 7" />
+            <path d="M5.5 10v9h13v-9" />
+            <path d="M10 19v-5h4v5" />
+          </svg>
+        </span>
+        Casa 3D
+      </a>
+      <nav class="nav-links" aria-label="Sezioni">
+        <a href="#funzioni">Funzioni</a>
+        <a href="#come">Come funziona</a>
+        <a href="#galleria">Schermate</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+      <a class="btn btn-small" href="https://github.com/shadyMUI/casa3d/releases/latest/download/Casa3D-Setup-0.2.0.exe">Scarica per Windows</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <p class="eyebrow">Windows 10/11 · gratis · senza account</p>
+        <h1>
+          La tua planimetria diventa<br />
+          <span class="accent">una casa in 3D.</span>
+        </h1>
+        <p class="lead">
+          Carichi la foto della pianta, tracci i muri in scala e arredi la casa in tempo reale. Quando è pronta la luce
+          diventa realistica e il path tracer ne fa una fotografia. Nessun account, nessun cloud: gira sul tuo PC.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/shadyMUI/casa3d/releases/latest/download/Casa3D-Setup-0.2.0.exe">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <path d="M12 4v11" />
+              <path d="m7 11 5 5 5-5" />
+              <path d="M5 19h14" />
+            </svg>
+            Scarica per Windows
+          </a>
+          <a class="btn btn-ghost" href="#galleria">Guarda le schermate</a>
+        </div>
+        <p class="fineprint">Installer .exe · circa 100 MB · niente da configurare</p>
+
+        <figure class="shot shot-hero">
+          <img src="img/hero.jpg" alt="Soggiorno arredato reso con il path tracer di Casa 3D" width="1600" height="1000" />
+          <figcaption>Path tracing, 512 campioni — una stanza disegnata e arredata in app.</figcaption>
+        </figure>
+      </section>
+
+      <section id="funzioni" class="section">
+        <div class="section-head">
+          <h2>Dalla pianta alla foto, senza uscire dall'app</h2>
+          <p>Un editor di planimetrie, un catalogo di arredi, un motore di luce e un path tracer. In una finestra sola.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <span class="icon" aria-hidden="true">📐</span>
+            <h3>Disegno in scala</h3>
+            <p>
+              Carichi un JPG o la foto di una pianta stampata: la ridisegni sopra, con snap a 25 cm, angoli a 15°,
+              quote live e aperture agganciate al muro giusto.
+            </p>
+          </article>
+          <article class="card">
+            <span class="icon" aria-hidden="true">✨</span>
+            <h3>Riconoscimento AI (opzionale)</h3>
+            <p>
+              Un modello di visione legge muri, porte, stanze e arredi dal disegno; il codice raddrizza gli angoli e
+              ricava la scala. Prima di applicare vedi il rapporto e le cose da controllare.
+            </p>
+          </article>
+          <article class="card">
+            <span class="icon" aria-hidden="true">🛋️</span>
+            <h3>Arredi e modelli veri</h3>
+            <p>
+              Otto arredi parametrici, i tuoi modelli glTF e un catalogo di ~250 mobili realistici CC0 da Poly
+              Haven, scaricabili dall'app. Entrano alla misura reale, anche compressi (Draco, meshopt, KTX2).
+            </p>
+          </article>
+          <article class="card">
+            <span class="icon" aria-hidden="true">💡</span>
+            <h3>Luci che si credono</h3>
+            <p>
+              Ambiente procedurale, materiali PBR, ombre morbide, tone mapping. La qualità si sceglie da sola in base
+              al PC: resta fluido mentre lavori.
+            </p>
+          </article>
+          <article class="card">
+            <span class="icon" aria-hidden="true">📷</span>
+            <h3>Foto realistica</h3>
+            <p>
+              Path tracing progressivo: la scena si accumula campione dopo campione e diventa un PNG da 1536×960 da
+              scaricare.
+            </p>
+          </article>
+          <article class="card">
+            <span class="icon" aria-hidden="true">🔒</span>
+            <h3>Sul tuo computer</h3>
+            <p>
+              Progetti in locale, modelli in IndexedDB, nessun upload. Il file di progetto è un <code>.json</code> che
+              apri dove vuoi, anche su un'altra macchina.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="come" class="section section-split">
+        <div class="section-head">
+          <h2>Tre passi, dieci minuti</h2>
+          <p>Quello che serve per avere una casa presentabile, non un render da tre giorni.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <div>
+              <h3>Carica la pianta</h3>
+              <p>JPG o PNG, anche storto: l'app lo riduce e lo usa come carta da lucido sotto il disegno.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div>
+              <h3>Traccia i muri</h3>
+              <p>
+                Due click su una parete nota per la scala, poi il disegno a catena: i muri si raccordano da soli e le
+                quote restano in vista.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div>
+              <h3>Arreda e fotografa</h3>
+              <p>Mobili, materiali e luci realistiche in tempo reale. Per la foto finale, il path tracer.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="galleria" class="section">
+        <div class="section-head">
+          <h2>Com'è fatta</h2>
+          <p>Schermate vere dell'app, non mockup.</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="shot">
+            <img src="img/app-pianta.jpg" alt="Editor della planimetria con muri, quote e aperture" width="1224" height="765" loading="lazy" />
+            <figcaption><b>Pianta</b> — muri, quote, porte e finestre, con la foto sotto in trasparenza.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="img/app-3d.jpg" alt="Vista 3D di un soggiorno arredato con luci realistiche" width="1224" height="765" loading="lazy" />
+            <figcaption><b>3D</b> — arredi alla misura reale, luci d'interno, materiali per ogni superficie.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="img/app-materiali.jpg" alt="Pannello dei materiali con intonaco, legno e gres" width="1224" height="765" loading="lazy" />
+            <figcaption><b>Materiali</b> — intonaco, legno chiaro e scuro, gres, tessuto, metallo: un click per superficie.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="privacy" class="section band">
+        <div>
+          <h2>Nessun account. Nessun server. Nessun upload.</h2>
+          <p class="lead">
+            Casa 3D è un'app desktop: quello che disegni resta sul disco del tuo computer. Niente registrazione, niente
+            abbonamento, niente progetti su un cloud che non controlli.
+          </p>
+        </div>
+        <ul class="checks">
+          <li>Progetti in <code>localStorage</code>, modelli 3D in IndexedDB.</li>
+          <li>Il riconoscimento AI è facoltativo e usa una chiave tua.</li>
+          <li>Dopo il primo avvio funziona anche senza rete.</li>
+          <li>Export e import del progetto in un <code>.json</code> leggibile.</li>
+        </ul>
+      </section>
+
+      <section class="section final">
+        <h2>Pronto a vedere casa tua?</h2>
+        <p class="lead">Installa, apri la planimetria, disegna. Il resto viene da sé.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/shadyMUI/casa3d/releases/latest/download/Casa3D-Setup-0.2.0.exe">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <path d="M12 4v11" />
+              <path d="m7 11 5 5 5-5" />
+              <path d="M5 19h14" />
+            </svg>
+            Scarica per Windows
+          </a>
+        </div>
+        <p class="fineprint">Windows 10/11 a 64 bit · l'installer non è firmato: SmartScreen può chiedere conferma.</p>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+            <path d="M3 11 12 4l9 7" />
+            <path d="M5.5 10v9h13v-9" />
+            <path d="M10 19v-5h4v5" />
+          </svg>
+        </span>
+        Casa 3D
+      </div>
+      <p>Progetto portfolio — React, three.js, path tracing nel browser. Il codice non è pubblico.</p>
+    </footer>
+  </body>
+</html>

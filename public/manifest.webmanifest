@@ -1,0 +1,17 @@
+{
+  "name": "Casa 3D — dalla pianta alla casa arredata",
+  "short_name": "Casa 3D",
+  "description": "Dalla foto della planimetria alla casa 3D arredata: muri, aperture, arredi e foto realistica, nel browser.",
+  "lang": "it",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0c0e12",
+  "theme_color": "#0c0e12",
+  "categories": ["design", "productivity", "utilities"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

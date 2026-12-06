@@ -1,0 +1,53 @@
+{
+  "name": "casa3d-desktop",
+  "productName": "Casa 3D",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Casa 3D — planimetria, casa arredata e foto realistica, sul desktop",
+  "author": "Shady Maarouf",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "pack": "node scripts/pack.mjs"
+  },
+  "devDependencies": {
+    "electron": "^38.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.shady.casa3d",
+    "productName": "Casa 3D",
+    "copyright": "Casa 3D",
+    "directories": {
+      "output": "../release",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.cjs",
+      "app/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Casa 3D",
+      "artifactName": "Casa3D-Setup-${version}.${ext}",
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}
